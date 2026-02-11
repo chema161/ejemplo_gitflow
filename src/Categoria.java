@@ -1,0 +1,7 @@
+
+public enum Categoria {
+    Backend
+    
+}
+
+
